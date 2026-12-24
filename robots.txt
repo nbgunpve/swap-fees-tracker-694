@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nbgunpve.github.io/swap-fees-tracker-694/sitemap.xml
